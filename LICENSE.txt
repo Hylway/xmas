@@ -1,0 +1,30 @@
+Copyright © 2026 Hylway. All rights reserved except as stated below.
+星河凝雪 · Merry Christmas | https://github.com/Hylway/xmas
+
+本声明仅适用于 Hylway 享有权利的代码、视觉设计、交互及其他内容。
+欢迎个人非商业在线体验和分享原网页链接 https://hylway.github.io/xmas/ 。
+未经权利人事先书面许可，不得商用、转售、收费提供访问、复制分发、改编发布、
+重新部署或移除、替换署名。限制同样适用于修改、换名或打包后的版本。
+如需授权，请通过项目仓库的 Issues 提出申请，说明用途、平台及使用范围。
+获准转载、二次创作或在视频中展示时，请在显著位置注明
+“星河凝雪 · Hylway · https://github.com/Hylway/xmas”，另有书面约定的除外。
+署名本身不构成授权。请勿在公开讨论中提交个人联系方式或敏感资料。
+
+This notice covers only material in which Hylway holds rights, including code,
+visual design and interactions. Personal, noncommercial use of the live page and
+sharing its original link are welcome. Prior written permission is required for
+commercial use, resale, paid access, copying and redistribution, publication of
+adaptations, redeployment, or removal or replacement of attribution. These terms
+also cover modified, renamed and repackaged versions.
+Request permission through repository Issues, describing the purpose, platform
+and scope. Do not post personal contact details or sensitive information.
+Unless otherwise agreed in writing, credit authorized reposts, adaptations and
+videos prominently as “星河凝雪 · Hylway · https://github.com/Hylway/xmas”.
+Attribution alone does not grant permission.
+
+第三方素材依各自许可使用，内嵌字体的版权及 SIL OFL 1.1 许可见 index.html。
+本声明不限制法律允许的使用，也不限制 GitHub 服务条款允许的查看和 Fork。
+Third-party materials remain subject to their own terms. See index.html for
+embedded font credits and SIL OFL 1.1 notices. Nothing here limits uses permitted
+by applicable law or viewing and forking under GitHub's Terms of Service.
+
